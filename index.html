@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="container">
+       
+        <h1>Speed Check Tester</h1>
+         <div class="text-box">
+        <p id="text"></p>   
+        </div>
+        <textarea  id="input"  oninput="startTimer()" placeholder="Write text here....." ></textarea>
+          <div class="stats">
+
+            <div class="card">
+                <h3>⏱ Time</h3>
+                <span id="time">0</span>s
+            </div>
+             <div class="card">
+                <h3>⚡ WPM</h3>
+                <span id="wpm">0</span>
+            </div>
+
+           
+              
+
+        </div>
+         <div class="btns">
+            <button id="start-btn" onclick="checkSpeed()">Start</button>
+            <button id="reset-btn" onclick="resetTest()">Reset</button>
+       
+
+
+        <script src="app.js"></script>
+    </div>
+</body>
+</html>
